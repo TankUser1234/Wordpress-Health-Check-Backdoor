@@ -25,7 +25,6 @@ Estimated **CVSS 3.1 ≈ 3.7 (Low)**. CWE-330 / CWE-338 (weak PRNG) + CWE-613
 | `setup.sh` | Bootstraps the lab, deploys the health-check MU plugin, and stores a `health-check-disable-plugin-hash` exactly as the plugin generates it (`md5(rand())`). |
 | `throughput_probe.py` | Measures sustained request rate against the gate — evidence that it applies no rate limit, lockout, or auth. |
 | `poc_online_bruteforce.py` | Online candidate-enumeration test using the `Expires`-header response difference; sharded (`--shards`/`--shard`) and resumable (`--start`). Illustrates the missing control; see scope note below. |
-| `evidence/online-bruteforce-access.log` | Target-side Apache log: 500,077 gate requests accepted unthrottled in ~9.5 min (~882 req/s). |
 
 ## Requirements
 
