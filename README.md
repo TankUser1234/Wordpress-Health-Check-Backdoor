@@ -67,13 +67,6 @@ This is defensive security research, intended for disclosure to the plugin
 maintainers. Run it **only** against the local lab it builds, or against systems you
 are explicitly authorized to test. Do not use it against third-party sites.
 
-## Disclosure
-
-Health Check & Troubleshooting is maintained by the WordPress.org team. Report via
-[Wordfence Bug Bounty](https://www.wordfence.com/threat-intel/vulnerabilities/submit),
-[HackerOne / WordPress](https://hackerone.com/wordpress), or the plugin's security
-contacts on wordpress.org.
-
 ## Affected
 
 - **Plugin:** Health Check & Troubleshooting — **1.7.1**
